@@ -15,3 +15,4 @@ for i, quote in enumerate(quotes, 1):
 
     # author = quote.select_one("small.author").get_text(strip=True)
     # print(f"{i}. {text} - {author}")
+

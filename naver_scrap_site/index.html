@@ -66,9 +66,7 @@ h1{margin:0; font-size:18px}
   border:1px solid rgba(31,42,56,.8); background:rgba(15,22,32,.6);
   padding:4px 10px; border-radius:999px;
 }
-.badge{
-  font-size:11px; color:var(--accent);
-}
+.badge{ font-size:11px; color:var(--accent); }
 .note{color:var(--muted); font-size:12px; margin-top:14px}
 </style>
 </head>
@@ -77,9 +75,9 @@ h1{margin:0; font-size:18px}
     <div class="header-inner">
       <div>
         <h1>네이버 섹션 스크랩 (101~105)</h1>
-        <div class="sub">생성: 2026-01-02 17:41:08 · 버튼을 눌러 섹션별 스크랩 결과 확인</div>
+        <div class="sub">생성: 2026-01-04 21:57:22 · 섹션별 CSV + 로컬 대표이미지 다운로드</div>
       </div>
-      <div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
         <a class="btn" href="https://news.naver.com/" target="_blank" rel="noopener noreferrer">네이버 뉴스</a>
       </div>
     </div>
@@ -92,30 +90,25 @@ h1{margin:0; font-size:18px}
           <div class="t">101_경제</div>
           <div class="d">스크랩 12건 보기</div>
         </a>
-        
         <a class="bigbtn" href="section_102.html">
           <div class="t">102_사회</div>
           <div class="d">스크랩 12건 보기</div>
         </a>
-        
         <a class="bigbtn" href="section_103.html">
           <div class="t">103_생활문화</div>
           <div class="d">스크랩 12건 보기</div>
         </a>
-        
         <a class="bigbtn" href="section_104.html">
           <div class="t">104_세계</div>
           <div class="d">스크랩 12건 보기</div>
         </a>
-        
         <a class="bigbtn" href="section_105.html">
           <div class="t">105_IT과학</div>
           <div class="d">스크랩 12건 보기</div>
         </a>
-        
     </div>
     <div class="note">
-      * 각 섹션 페이지는 “원문(네이버 기사)”에서 제목/신문사/대표이미지를 다시 추출해 표시합니다. 추출 실패 시 섹션 목록 정보로 대체됩니다.
+      * CSV는 data/ 폴더에 저장됩니다. 대표이미지는 images/ 폴더에 다운로드되며, 섹션 HTML은 로컬 이미지를 &lt;img&gt;로 태그해 표시합니다.
     </div>
   </div>
 </body>
